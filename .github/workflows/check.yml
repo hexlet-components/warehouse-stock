@@ -64,7 +64,7 @@ jobs:
               RANGE="$TO"
             fi
           fi
-          betterleaks git --log-opts="$RANGE" --no-banner .
+          betterleaks git --revision="$RANGE" --no-banner .
         env:
           FROM: ${{ github.event.pull_request.base.sha || github.event.before }}
           TO: ${{ github.event.pull_request.head.sha || github.sha }}
